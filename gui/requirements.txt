@@ -1,0 +1,5 @@
+PyQt5==5.15.2
+numpy
+matplotlib
+openpyxl
+bleak==0.20.2
